@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+	<persistence-unit name="student-internship-system">
+		<class>org.unibl.etf.ip.internship.model.Company</class>
+		<class>org.unibl.etf.ip.internship.model.Faculty</class>
+		<class>org.unibl.etf.ip.internship.model.Student</class>
+		<class>org.unibl.etf.ip.internship.model.User</class>
+		<class>org.unibl.etf.ip.internship.model.Internship</class>
+		<class>org.unibl.etf.ip.internship.model.WorkDiary</class>
+		<class>org.unibl.etf.ip.internship.model.Application</class>
+		<class>org.unibl.etf.ip.internship.model.CvEducation</class>
+		<class>org.unibl.etf.ip.internship.model.CvExperience</class>
+		<class>org.unibl.etf.ip.internship.model.CvInterest</class>
+		<class>org.unibl.etf.ip.internship.model.CvInternship</class>
+		<class>org.unibl.etf.ip.internship.model.CvSkill</class>
+		<class>org.unibl.etf.ip.internship.model.AiRecommendation</class>
+		<class>org.unibl.etf.ip.internship.model.Feedback</class>
+	</persistence-unit>
+</persistence>
